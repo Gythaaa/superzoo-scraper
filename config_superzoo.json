@@ -1,0 +1,11 @@
+{
+    "google_sheets": {
+        "service_account_file": "config/service_account.json",
+        "spreadsheet_id": "TU_ID_AQUI",
+        "sheet_name": "Productos_Superzoo"
+    },
+    "schedule": {
+        "time": "09:00",
+        "run_now": true
+    }
+}
