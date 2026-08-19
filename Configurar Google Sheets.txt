@@ -1,0 +1,42 @@
+2.1 Crear Service Account en Google Cloud
+Ve a Google Cloud Console
+
+Crea un proyecto o selecciona uno existente
+
+Habilita las APIs:
+
+Google Sheets API
+
+Google Drive API
+
+Ve a Credenciales → Crear credenciales → Cuenta de servicio
+
+Asigna el nombre: superzoo-scraper
+
+Asigna los roles:
+
+Editor de Sheets
+
+Editor de Drive
+
+Completa la creación
+
+En la cuenta creada, ve a Claves → Agregar clave → Crear nueva clave
+
+Selecciona JSON y descarga el archivo
+
+Renómbralo a service_account.json y colócalo en la carpeta config/
+
+2.2 Compartir la Hoja de Cálculo
+Crea una hoja de Google Sheets en sheets.new
+
+Haz clic en Compartir (botón azul)
+
+Agrega el email de la service account (está en service_account.json → client_email)
+
+Dale permisos de Editor
+
+Copia el ID de la hoja desde la URL:
+
+text
+https://docs.google.com/spreadsheets/d/ID_DE_TU_HOJA/edit
