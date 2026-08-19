@@ -77,5 +77,5 @@ Este script extrae automáticamente **todos los productos y precios** de [SuperZ
 ### Paso 1: Clonar el Repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/superzoo-scraper.git
+git clone https://github.com/Gythaaa/superzoo-scraper.git
 cd superzoo-scraper
